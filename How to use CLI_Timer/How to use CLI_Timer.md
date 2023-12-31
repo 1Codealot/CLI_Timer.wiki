@@ -4,12 +4,12 @@ This assumes you have CLI_Timer installed (as "CLI_Timer")
 You must run this program in a terminal emulator.
 
 # Contents
-1. [List of arguments](<# List of arguments>) 
-	1. [Puzzle arguments](<## Puzzle arguments>)
-	2. [Event modifiers](<## Event modifiers>)
-	3. [Additional options](<## Additional options>) 
-2. [Being prompted](<# Being prompted>)
-3. [Example commands](<# Example commands>)
+1. [List of arguments](<#List of arguments>)
+	1. [Puzzle arguments](<##Puzzle arguments>)
+	2. [Event modifiers](<##Event modifiers>)
+	3. [Additional options](<##Additional options>) 
+2. [Being prompted](<#Being prompted>)
+3. [Example commands](<#Example commands>)
 
 
 # List of arguments

@@ -2,13 +2,16 @@ This is the wiki page for CLI_Timer!
 
 # Contents
 1. This Page
-	1. [What is CLI_Timer?](<# What is CLI_Timer?>)
-	2. [Why was this made?](<# Why was this made?>)
+	1. [What is CLI_Timer?](<#What is CLI_Timer?>)
+	2. [Why was this made?](<#Why was this made?>)
 
 2. Other Pages
 	1. [How to use CLI_Timer](<How to use CLI_Timer>)
-		1. [List of arguments](<How to use CLI_Timer# List of arguments>) 
-		2. [Example commands](<How to use CLI_Timer# Example commands>)
+		1. [List of arguments](<How to use CLI_Timer#List of arguments>) 
+			1. [Puzzle arguments](<How to use CLI_Timer##Puzzle arguments>)
+			2. [Event modifiers](<How to use CLI_Timer##Event modifiers>)
+			3. [Additional options](<How to use CLI_Timer##Additional options>)
+		2. [Example commands](<How to use CLI_Timer#Example commands>)
 
 	2. [How the software works](<How the software works>)
 		1. Specific Files
