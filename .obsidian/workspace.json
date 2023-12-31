@@ -1,0 +1,151 @@
+{
+  "main": {
+    "id": "d018a3e3127873e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "d460cbb34922b543",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2c77cd02a251898c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ca0c02a62d63fdcc",
+    "type": "split",
+    "children": [
+      {
+        "id": "93d3aadbe9266860",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b648ab422b5c1ec9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "ca2552ef9e74e771",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "b8efc1ce86bf43c5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "a532771c6d42cecf",
+    "type": "split",
+    "children": [
+      {
+        "id": "f26ed1e86e0e5db5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3ca0dd6033fce0a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "38f7c169dcfb8f71",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "cd7b806dd982746c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "dc3ff662007c3294",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "2c77cd02a251898c",
+  "lastOpenFiles": [
+    "CLI_Timer wiki.md",
+    "How the software works.md",
+    "How to use CLI_Timer.md",
+    "How.md",
+    "What is CLI_Timer?.md",
+    "How to use CLI_Timer..md"
+  ]
+}
